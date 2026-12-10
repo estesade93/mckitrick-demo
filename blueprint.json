@@ -1,0 +1,51 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "meta": {
+    "title": "McKITRICK · Concepto de sitio (Punto Medio)",
+    "description": "Demo editable del sitio de McKITRICK. Concepto de Punto Medio, no indexado.",
+    "author": "Punto Medio Transformación Digital"
+  },
+  "features": {
+    "networking": false
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/estesade93/mckitrick-demo/main/mckitrick-tema.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/estesade93/mckitrick-demo/main/mckitrick-contenido.wxr"
+      },
+      "fetchAttachments": false,
+      "rewriteUrls": false
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "McKITRICK",
+        "blogdescription": "Grupo de soluciones profesionales",
+        "blog_public": "0",
+        "permalink_structure": "/%postname%/"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; $u = get_user_by('login','admin'); if ($u) { update_user_meta($u->ID, $GLOBALS['wpdb']->get_blog_prefix() . 'persisted_preferences', array('core/edit-post' => array('welcomeGuide' => false, 'fullscreenMode' => false), 'core/edit-site' => array('welcomeGuide' => false), 'core' => array('enableChoosePatternModal' => false))); } flush_rewrite_rules(false);"
+    }
+  ]
+}

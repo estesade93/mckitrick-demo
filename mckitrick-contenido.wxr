@@ -1,0 +1,2761 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>McKITRICK</title>
+	<link>https://mckitrick.local</link>
+	<description>Grupo de soluciones profesionales</description>
+	<language>es-MX</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://mckitrick.local</wp:base_site_url>
+	<wp:base_blog_url>https://mckitrick.local</wp:base_blog_url>
+	<wp:category>
+		<wp:term_id>2</wp:term_id>
+		<wp:category_nicename>ejemplo</wp:category_nicename>
+		<wp:category_parent></wp:category_parent>
+		<wp:cat_name><![CDATA[Ejemplo]]></wp:cat_name>
+	</wp:category>
+	<item>
+<title>Inicio</title>
+<link>https://mckitrick.local/inicio/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=10</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"hero","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull hero">
+<!-- wp:html -->
+<div class="hero-media" style="background:#082e26 url(/wp-content/themes/mckitrick/assets/images/hero-poster.jpg) center/cover no-repeat"><video class="hero-video" autoplay muted loop playsinline poster="/wp-content/themes/mckitrick/assets/images/hero-poster.jpg" src="/wp-content/themes/mckitrick/assets/video/hero.mp4"></video></div>
+<!-- /wp:html -->
+<!-- wp:group {"layout":{"type":"default"},"className":"hero-copy"} -->
+<div class="wp-block-group hero-copy">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Grupo McKITRICK</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"className":"hero-title"} -->
+<h1 class="wp-block-heading hero-title">Claridad para decidir.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"hero-deck"} -->
+<p class="hero-deck">Asesoría legal, financiera, de riesgos, inmobiliaria y aeronáutica. Un mismo estándar.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons {"className":"hero-actions"} -->
+<div class="wp-block-buttons hero-actions">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/el-grupo/">El grupo</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/#areas">Las áreas</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+<!-- wp:paragraph {"className":"provisional"} -->
+<p class="provisional">Clip provisional. Video de stock con licencia libre (Mixkit). Pendiente de material institucional de McKITRICK.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Un grupo, cinco prácticas.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>McKITRICK integra asesoría legal, estratégica, valuación, gestión y monetización de activos, y servicios para reestructuración e insolvencia.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:paragraph {"className":"pull"} -->
+<p class="pull">Soluciones integrales en un solo lugar para proteger y potenciar el patrimonio, con agilidad, transparencia y enfoque a resultados.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly","anchor":"areas"} -->
+<div id="areas" class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Áreas</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Cada práctica conserva su espacio.</h2>
+<!-- /wp:heading -->
+<!-- wp:group {"layout":{"type":"default"},"className":"area-list"} -->
+<div class="wp-block-group area-list">
+<!-- wp:group {"layout":{"type":"default"},"className":"area-row"} -->
+<div class="wp-block-group area-row">
+<!-- wp:paragraph {"className":"area-num"} -->
+<p class="area-num">01</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Abogados</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Servicios jurídicos en materia corporativa, de insolvencia, administrativa y de litigio. <a href="/abogados/">Ver área</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/abogados.jpg" alt="Estantería de libros"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"area-row"} -->
+<div class="wp-block-group area-row">
+<!-- wp:paragraph {"className":"area-num"} -->
+<p class="area-num">02</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Aviation</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Derecho aeronáutico, con sede en Ciudad de México y Houston. <a href="/aviation/">Ver área</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/aviation.jpg" alt="Aeronave en aproximación"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"area-row"} -->
+<div class="wp-block-group area-row">
+<!-- wp:paragraph {"className":"area-num"} -->
+<p class="area-num">03</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Finance</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Consultoría, toma de control, reestructuración y concursos mercantiles. <a href="/finance/">Ver área</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/finance.jpg" alt="Torres de vidrio"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"area-row"} -->
+<div class="wp-block-group area-row">
+<!-- wp:paragraph {"className":"area-num"} -->
+<p class="area-num">04</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Insurance</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Identificación de riesgos y transferencia a aseguradoras. <a href="/insurance/">Ver área</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/insurance.jpg" alt="Fachada de vidrio"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"area-row"} -->
+<div class="wp-block-group area-row">
+<!-- wp:paragraph {"className":"area-num"} -->
+<p class="area-num">05</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Real Estate</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Administración y monetización de bienes inmuebles y activos. <a href="/real-estate/">Ver área</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/real-estate.jpg" alt="Arquitectura residencial contemporánea"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"band reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull band reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Estructuramos y ejecutamos.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Monetizar activos y ordenar pasivos pide trazabilidad, confidencialidad y métricas de avance.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contacto/">Contacto</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Insights</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Notas de ejemplo.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Tres textos marcados como ejemplo. No son comunicaciones publicadas por el grupo.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+
+<div class="note-grid">
+<article class="note-card"><p class="badge">Ejemplo</p><h3><a href="/ejemplo-orden-en-un-concurso/">Orden en un concurso mercantil</a></h3><p>Qué cubre un equipo que interviene en administración y control cuando una empresa entra a concurso.</p></article>
+<article class="note-card"><p class="badge">Ejemplo</p><h3><a href="/ejemplo-programa-de-riesgos/">Antes de transferir un riesgo</a></h3><p>Identificación, análisis y las tres vías de financiamiento que publica Insurance.</p></article>
+</div>
+<div id="mas-notas" hidden>
+<div class="note-grid" style="margin-top:1.5rem">
+<article class="note-card"><p class="badge">Ejemplo</p><h3><a href="/ejemplo-frentes-de-una-operacion-aerea/">Frentes de una operación aérea</a></h3><p>Regulatorio, contratos, seguros y respuesta en aeropuerto. Un esquema, no un caso.</p></article>
+</div>
+</div>
+<p style="margin-top:1.5rem"><button class="more-button" type="button" data-more aria-expanded="false" aria-controls="mas-notas">Más notas</button></p>
+
+<!-- /wp:html -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/insights/">Ver insights</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/foro.jpg" alt="Pasillo de un espacio de trabajo, sin personas en primer plano"/></figure>
+<!-- /wp:image -->
+<!-- wp:paragraph {"className":"muted"} -->
+<p class="muted">Fotografía de stock. Pendiente de imagen institucional.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Foro McKITRICK</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Conversaciones con impacto.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Podcast del grupo. No está atado a una sola práctica. Invita a personas que trabajan, construyen y aportan al país.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/foro/">Ir a Foro</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Oficinas</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Santa Fe, un solo edificio.</h2>
+<!-- /wp:heading -->
+<!-- wp:html -->
+<figure class="map-frame"><iframe title="Mapa: Prol. Paseo de la Reforma 1236, Santa Fe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-99.2825%2C19.3518%2C-99.2676%2C19.3632&amp;layer=mapnik&amp;marker=19.3574843%2C-99.2750919"></iframe></figure>
+<!-- /wp:html -->
+<!-- wp:paragraph -->
+<p>Prol. Paseo de la Reforma 1236, Col. Santa Fe, Cuajimalpa de Morelos, C.P. 05348, Ciudad de México.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="tel:+525572527600">+52 55 7252 7600</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"floor-legend"} -->
+<div class="wp-block-group floor-legend">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Planta Baja · esta área</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Abogados y Real Estate.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Piso 6</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Aviation, Insurance y Finance.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph -->
+<p>La distribución por piso proviene de la indicación del cliente. La dirección publicada en los sitios actuales figura en planta baja.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:paragraph {"className":"pull"} -->
+<p class="pull">Mismo domicilio para las cinco áreas. El piso cambia.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>10</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>inicio</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>El grupo</title>
+<link>https://mckitrick.local/el-grupo/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=11</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"hero page-hero","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull hero page-hero">
+<!-- wp:html -->
+<div class="hero-media"><img src="/wp-content/themes/mckitrick/assets/images/grupo.jpg" alt=""/></div>
+<!-- /wp:html -->
+<!-- wp:group {"layout":{"type":"default"},"className":"hero-copy"} -->
+<div class="wp-block-group hero-copy">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">El grupo</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"className":"hero-title"} -->
+<h1 class="wp-block-heading hero-title">Consistencia es confianza.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"hero-deck"} -->
+<p class="hero-deck">La marca debe verse, sonar y comportarse igual, sin importar el canal.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/equipo/">Equipo</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contacto/">Contacto</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Quiénes somos</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>McKITRICK es un grupo multidisciplinario de soluciones profesionales. Integra asesoría legal, estratégica, valuación, gestión y monetización de activos, y servicios especializados para reestructuración e insolvencia.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>El enfoque publicado es de eficiencia, transparencia y resultados para empresas y patrimonios.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/finance.jpg" alt="Edificios de oficinas vistos desde abajo"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Propósito</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Ser el centro integral que acompaña a personas y empresas con soluciones legales, financieras, operativas y de gestión de riesgos, para orientar decisiones y sostener resultados con transparencia e innovación.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Misión</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Brindar soluciones integrales con un servicio eficiente, personalizado y vanguardista, alineado a las necesidades del cliente y a principios de honestidad, apoyado en colaboración y análisis con sustento.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"band reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull band reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Valores</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Cómo se conduce el grupo.</h2>
+<!-- /wp:heading -->
+<!-- wp:group {"layout":{"type":"default"},"className":"values"} -->
+<div class="wp-block-group values">
+<!-- wp:paragraph -->
+<p>Honestidad</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Orientación a resultados</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Confianza</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Integridad</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Excelencia profesional</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Transparencia e innovación</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Visión</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Consolidarse y posicionarse como una organización reconocida por la calidad y la efectividad de sus servicios, con una propuesta de atención competitiva y evolución constante.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Los sitios actuales también nombran a McKITRICK Abogados Colombia. [Texto por definir].</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"band reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull band reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">El equipo está publicado en parte.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Abogados, Finance y Aviation tienen nombres en sus sitios. Insurance y Real Estate aún no.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/equipo/">Ver directorio</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>11</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>el-grupo</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Abogados</title>
+<link>https://mckitrick.local/abogados/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=12</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"hero page-hero","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull hero page-hero">
+<!-- wp:html -->
+<div class="hero-media"><img src="/wp-content/themes/mckitrick/assets/images/abogados.jpg" alt=""/></div>
+<!-- /wp:html -->
+<!-- wp:group {"layout":{"type":"default"},"className":"hero-copy"} -->
+<div class="wp-block-group hero-copy">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">McKITRICK Abogados</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"className":"hero-title"} -->
+<h1 class="wp-block-heading hero-title">Soluciones jurídicas con principio.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"hero-deck"} -->
+<p class="hero-deck">Derecho corporativo, insolvencia, administrativo y litigio estratégico. Casa matriz en la Ciudad de México.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#red">Encuentra a tu abogado</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contacto/">Contacto</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+<!-- wp:paragraph {"className":"floor-chip"} -->
+<p class="floor-chip">Planta Baja</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">La práctica</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Honestidad y cero corrupción.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>El despacho publica esos dos principios como rectores. El compromiso es ofrecer soluciones legales y de negocio alineadas a ellos.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Misión publicada: soluciones integrales en servicios legales, acordes a las necesidades del cliente.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/abogados.jpg" alt="Libros en estantería, luz controlada"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Servicios</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Cuatro materias y una subespecialidad.</h2>
+<!-- /wp:heading -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service-grid"} -->
+<div class="wp-block-group service-grid">
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">01</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Derecho corporativo</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Participa en constitución, transformación, disolución, fusión y liquidación de sociedades. También en consejos de administración.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">02</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Litigio estratégico</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Litigio administrativo, civil y mercantil, telecomunicaciones, medios de defensa constitucional y concursos mercantiles.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">03</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Derecho de insolvencias</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Profesionistas con registro ante el IFECOM. Administración y control de empresas con problemas de insolvencia: legal, contable, fiscal, financiero y de TI.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">04</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Derecho administrativo</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Gestiones ante dependencias para permisos, licencias, autorizaciones y registros. Medios de defensa y juicios de nulidad.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">05</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Telecomunicaciones</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Subespecialidad: inversión en servicios de telecomunicación, concesiones y contratos, para clientes nacionales y extranjeros.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly","anchor":"red"} -->
+<div id="red" class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Red nacional</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Encuentra a tu abogado.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>McKITRICK cuenta con una red de abogados a nivel nacional. Cubre prácticamente la totalidad de la República Mexicana. Al interior, la red se conoce como First Response. No es el mismo servicio que el First Response de Aviation.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>El directorio por entidad todavía no está publicado.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+
+<form class="finder" action="#resultado-red">
+<label for="entidad">Entidad</label>
+<select id="entidad" name="entidad">
+<option>Aguascalientes</option><option>Baja California</option><option>Baja California Sur</option>
+<option>Campeche</option><option>Chiapas</option><option>Chihuahua</option><option>Ciudad de México</option>
+<option>Coahuila</option><option>Colima</option><option>Durango</option><option>Estado de México</option>
+<option>Guanajuato</option><option>Guerrero</option><option>Hidalgo</option><option>Jalisco</option>
+<option>Michoacán</option><option>Morelos</option><option>Nayarit</option><option>Nuevo León</option>
+<option>Oaxaca</option><option>Puebla</option><option>Querétaro</option><option>Quintana Roo</option>
+<option>San Luis Potosí</option><option>Sinaloa</option><option>Sonora</option><option>Tabasco</option>
+<option>Tamaulipas</option><option>Tlaxcala</option><option>Veracruz</option><option>Yucatán</option><option>Zacatecas</option>
+</select>
+<button type="submit">Buscar</button>
+</form>
+<p id="resultado-red" hidden>Para <strong data-place></strong>: [Directorio por entidad por definir]. La red cubre prácticamente la totalidad de la República Mexicana. Un asunto fuera de la Ciudad de México se canaliza con abogados de esa red.</p>
+
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">En esta área</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a class="socials" href="https://www.linkedin.com/company/mckitrick-abogados/">LinkedIn de McKITRICK Abogados</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<figure class="map-frame"><iframe title="Mapa: Prol. Paseo de la Reforma 1236, Santa Fe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-99.2825%2C19.3518%2C-99.2676%2C19.3632&amp;layer=mapnik&amp;marker=19.3574843%2C-99.2750919"></iframe></figure>
+<!-- /wp:html -->
+<!-- wp:paragraph -->
+<p>Prol. Paseo de la Reforma 1236, Col. Santa Fe, Cuajimalpa de Morelos, C.P. 05348, Ciudad de México.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="tel:+525572527600">+52 55 7252 7600</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"floor-legend"} -->
+<div class="wp-block-group floor-legend">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Planta Baja · esta área</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Abogados y Real Estate.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Piso 6</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Aviation, Insurance y Finance.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph -->
+<p>La distribución por piso proviene de la indicación del cliente. La dirección publicada en los sitios actuales figura en planta baja.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>12</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>abogados</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Aviation</title>
+<link>https://mckitrick.local/aviation/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=13</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"hero page-hero","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull hero page-hero">
+<!-- wp:html -->
+<div class="hero-media"><img src="/wp-content/themes/mckitrick/assets/images/aviation.jpg" alt=""/></div>
+<!-- /wp:html -->
+<!-- wp:group {"layout":{"type":"default"},"className":"hero-copy"} -->
+<div class="wp-block-group hero-copy">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">McKITRICK Aviation</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"className":"hero-title"} -->
+<h1 class="wp-block-heading hero-title">Derecho de la operación aérea.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"hero-deck"} -->
+<p class="hero-deck">Abogados y técnicos. Sedes en Ciudad de México y Houston. Asuntos en español, inglés y portugués.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#servicios">Servicios</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contacto/">Contacto</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+<!-- wp:paragraph {"className":"floor-chip"} -->
+<p class="floor-chip">Piso 6 · Ciudad de México</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Cobertura continental, dos domicilios.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Firma de abogados y técnicos especializados en derecho aeronáutico. El objetivo publicado es dar soluciones que sostengan el crecimiento y la seguridad de la operación.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Clientes de toda la cadena: aerolíneas comerciales, carga, aviación corporativa, MRO, fabricantes, empresas de leasing e inversionistas.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>El proceso publicado tiene cinco pasos: diagnóstico, plan, implementación, reporte y soporte permanente.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/aviation.jpg" alt="Aeronave comercial de frente, cielo gris"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly","anchor":"servicios"} -->
+<div id="servicios" class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Servicios</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service-grid"} -->
+<div class="wp-block-group service-grid">
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">01</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Asesoría regulatoria</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Normas OACI e IATA, y locales: DGAC, FAA y EASA. Certificaciones y permisos de vuelo.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">02</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Contratos y transacciones</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Arrendamiento, compraventa de aeronaves, financiación, fusiones y adquisiciones.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">03</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Litigio</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Accidentes, reclamaciones de pasajeros, seguros, responsabilidad civil y controversias comerciales.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">04</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">First Response</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Disponibilidad 24/7 para apoyo legal en operaciones críticas, incidentes y accidentes en aeropuertos del continente. Es un servicio de Aviation, distinto de la red de abogados.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">05</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Seguros y reclamaciones</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Reclamaciones por accidentes o daños, y pólizas de aviación.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">06</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Gobierno corporativo</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Estructuras, normativa y prácticas de gobierno en aerolíneas.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Houston</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>7901 Research Forest Drive, Ste 400 #3007, The Woodlands, TX 77382, Estados Unidos.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="tel:+17134891772">+1 (713) 489 1772</a>, publicado como toll free.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="tel:+525572527600">+52 55 7252 7600</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="mailto:alfonso@mckitrickaviation.com">alfonso@mckitrickaviation.com</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://www.linkedin.com/company/mckitrick-aviation/">LinkedIn de McKITRICK Aviation</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<figure class="map-frame"><iframe title="Mapa: Prol. Paseo de la Reforma 1236, Santa Fe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-99.2825%2C19.3518%2C-99.2676%2C19.3632&amp;layer=mapnik&amp;marker=19.3574843%2C-99.2750919"></iframe></figure>
+<!-- /wp:html -->
+<!-- wp:paragraph -->
+<p>Prol. Paseo de la Reforma 1236, Col. Santa Fe, Cuajimalpa de Morelos, C.P. 05348, Ciudad de México.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="tel:+525572527600">+52 55 7252 7600</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"floor-legend"} -->
+<div class="wp-block-group floor-legend">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Planta Baja</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Abogados y Real Estate.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Piso 6 · esta área</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Aviation, Insurance y Finance.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph -->
+<p>La distribución por piso proviene de la indicación del cliente. La dirección publicada en los sitios actuales figura en planta baja.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>13</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>aviation</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Finance</title>
+<link>https://mckitrick.local/finance/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=14</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"hero page-hero","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull hero page-hero">
+<!-- wp:html -->
+<div class="hero-media"><img src="/wp-content/themes/mckitrick/assets/images/finance.jpg" alt=""/></div>
+<!-- /wp:html -->
+<!-- wp:group {"layout":{"type":"default"},"className":"hero-copy"} -->
+<div class="wp-block-group hero-copy">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">McKITRICK Finance</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"className":"hero-title"} -->
+<h1 class="wp-block-heading hero-title">Cifras con fecha.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"hero-deck"} -->
+<p class="hero-deck">Consultoría, toma de control, reestructuraciones y concursos mercantiles.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#cifras">Las cifras</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contacto/">Contacto</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+<!-- wp:paragraph {"className":"floor-chip"} -->
+<p class="floor-chip">Piso 6</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Experiencia que el sitio sí nombra.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Funcional: estrategia y planeación, organización y gobierno corporativo, operaciones, fusiones y adquisiciones, viabilidad de proyectos, financiación, conciliación y liquidación, optimización y venta de activos.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Sectorial: financiero, banca y seguros; telecomunicaciones; sistemas; medios de pago y marketing digital; infraestructura; energía; transporte y aerolíneas.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Socios con más de 25 años acumulados de experiencia.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/finance.jpg" alt="Fachadas de cristal"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"band reveal","align":"full","templateLock":"contentOnly","anchor":"cifras"} -->
+<div id="cifras" class="wp-block-group alignfull band reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Corte al 31 de diciembre de 2024</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Lo que Finance publica.</h2>
+<!-- /wp:heading -->
+<!-- wp:group {"layout":{"type":"default"},"className":"stat-row"} -->
+<div class="wp-block-group stat-row">
+<!-- wp:group {"layout":{"type":"default"},"className":"stat"} -->
+<div class="wp-block-group stat">
+<!-- wp:paragraph {"className":"stat-value"} -->
+<p class="stat-value">+$4,120 m MXN</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"stat-label"} -->
+<p class="stat-label">Activos rescatados, empresas en operación</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"stat"} -->
+<div class="wp-block-group stat">
+<!-- wp:paragraph {"className":"stat-value"} -->
+<p class="stat-value">+$470 m MXN</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"stat-label"} -->
+<p class="stat-label">Recuperación de cartera</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"stat"} -->
+<div class="wp-block-group stat">
+<!-- wp:paragraph {"className":"stat-value"} -->
+<p class="stat-value">+$393 m MXN</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"stat-label"} -->
+<p class="stat-label">Activos enajenados</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"stat"} -->
+<div class="wp-block-group stat">
+<!-- wp:paragraph {"className":"stat-value"} -->
+<p class="stat-value">+$32,932 m MXN</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"stat-label"} -->
+<p class="stat-label">Pasivos reestructurados</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph {"className":"stat-source"} -->
+<p class="stat-source">Cifras tomadas de mckitrickfinance.com.mx. Millones de pesos.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Servicios</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service-grid"} -->
+<div class="wp-block-group service-grid">
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">01</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Toma de control</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Análisis de la empresa objetivo, negociación e integración operativa. El sitio indica que el equipo actúa como sustitución de la administración.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">02</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Consultoría</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Estrategia, finanzas, operaciones, tecnología, marketing y ventas, cumplimiento, innovación, fusiones y adquisiciones, y sustentabilidad.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">03</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Reestructuración</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Diagnóstico con estados financieros, rentabilidad, flujo y contexto de mercado. Después, un plan: estructura, costos, procesos y deuda.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">04</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Concursos mercantiles</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Práctica publicada junto con la toma de control y la consultoría.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Filosofía publicada</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service-grid"} -->
+<div class="wp-block-group service-grid">
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">01</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Colaboración</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Trabajo en equipo orientado a soluciones efectivas y pragmáticas.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">02</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Análisis con sustento</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Cuantitativo y cualitativo, para documentar la decisión.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">03</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Relación</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Comunicación constante con accionistas y directivos del cliente.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph -->
+<p><a href="https://www.linkedin.com/company/mckitrick-abogados/">LinkedIn publicado en el sitio de Finance</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="mailto:contacto@mckitrick.com.mx">contacto@mckitrick.com.mx</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<figure class="map-frame"><iframe title="Mapa: Prol. Paseo de la Reforma 1236, Santa Fe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-99.2825%2C19.3518%2C-99.2676%2C19.3632&amp;layer=mapnik&amp;marker=19.3574843%2C-99.2750919"></iframe></figure>
+<!-- /wp:html -->
+<!-- wp:paragraph -->
+<p>Prol. Paseo de la Reforma 1236, Col. Santa Fe, Cuajimalpa de Morelos, C.P. 05348, Ciudad de México.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="tel:+525572527600">+52 55 7252 7600</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"floor-legend"} -->
+<div class="wp-block-group floor-legend">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Planta Baja</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Abogados y Real Estate.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Piso 6 · esta área</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Aviation, Insurance y Finance.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph -->
+<p>La distribución por piso proviene de la indicación del cliente. La dirección publicada en los sitios actuales figura en planta baja.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>14</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>finance</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Insurance</title>
+<link>https://mckitrick.local/insurance/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=15</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"hero page-hero","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull hero page-hero">
+<!-- wp:html -->
+<div class="hero-media"><img src="/wp-content/themes/mckitrick/assets/images/insurance.jpg" alt=""/></div>
+<!-- /wp:html -->
+<!-- wp:group {"layout":{"type":"default"},"className":"hero-copy"} -->
+<div class="wp-block-group hero-copy">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">McKITRICK Insurance</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"className":"hero-title"} -->
+<h1 class="wp-block-heading hero-title">El riesgo, con nombre.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"hero-deck"} -->
+<p class="hero-deck">Identificamos exposiciones y las transferimos a aseguradoras, con coberturas adecuadas a la necesidad.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#metodo">Metodología</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contacto/">Contacto</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+<!-- wp:paragraph {"className":"floor-chip"} -->
+<p class="floor-chip">Piso 6</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Consultoría en riesgos y agente de seguros y fianzas.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>El equipo asesora con base en procesos de administración de riesgos y arma programas para decidir, mitigar el impacto y cumplir objetivos.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>El sitio recuerda que un programa de seguros da continuidad al negocio y que Sarbanes Oxley lo considera un punto de transparencia.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/insurance.jpg" alt="Fachada modular de vidrio"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Servicios</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service-grid"} -->
+<div class="wp-block-group service-grid">
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">01</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Fianzas</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Línea publicada en el menú del sitio actual.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">02</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Daños</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Línea publicada en el menú del sitio actual.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">03</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Microseguros</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Línea publicada en el menú del sitio actual.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">04</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Administración de riesgos</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Marco para ver juntos riesgos que hoy se gestionan por separado, y su efecto en utilidades y valor.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly","anchor":"metodo"} -->
+<div id="metodo" class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Metodología</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Cuatro pasos publicados.</h2>
+<!-- /wp:heading -->
+<!-- wp:html -->
+
+<ol class="steps">
+<li><span class="num">01</span><div><strong>Identificación</strong><p>Fuentes potenciales de pérdida: propiedades, responsabilidad civil, utilidades.</p></div></li>
+<li><span class="num">02</span><div><strong>Análisis y valoración</strong><p>Análisis cualitativo y cuantitativo del alcance de cada exposición.</p></div></li>
+<li><span class="num">03</span><div><strong>Financiamiento</strong><p>Retención en la empresa, transferencia a terceros, o una combinación.</p></div></li>
+<li><span class="num">04</span><div><strong>Soluciones</strong><p>Control del riesgo y continuidad del negocio.</p></div></li>
+</ol>
+
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph -->
+<p>Respaldo publicado, sin lista de compañías: las principales aseguradoras y afianzadoras del país, y un equipo de trayectoria. [Nombres de aseguradoras por definir].</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="mailto:atencionaclientes@mckinsurance.mx">atencionaclientes@mckinsurance.mx</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://www.linkedin.com/company/mckitrick-abogados/">LinkedIn publicado en el sitio de Insurance</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<figure class="map-frame"><iframe title="Mapa: Prol. Paseo de la Reforma 1236, Santa Fe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-99.2825%2C19.3518%2C-99.2676%2C19.3632&amp;layer=mapnik&amp;marker=19.3574843%2C-99.2750919"></iframe></figure>
+<!-- /wp:html -->
+<!-- wp:paragraph -->
+<p>Prol. Paseo de la Reforma 1236, Col. Santa Fe, Cuajimalpa de Morelos, C.P. 05348, Ciudad de México.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="tel:+525572527600">+52 55 7252 7600</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"floor-legend"} -->
+<div class="wp-block-group floor-legend">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Planta Baja</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Abogados y Real Estate.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Piso 6 · esta área</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Aviation, Insurance y Finance.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph -->
+<p>La distribución por piso proviene de la indicación del cliente. La dirección publicada en los sitios actuales figura en planta baja.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>15</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>insurance</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Real Estate</title>
+<link>https://mckitrick.local/real-estate/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=16</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"hero page-hero","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull hero page-hero">
+<!-- wp:html -->
+<div class="hero-media"><img src="/wp-content/themes/mckitrick/assets/images/real-estate.jpg" alt=""/></div>
+<!-- /wp:html -->
+<!-- wp:group {"layout":{"type":"default"},"className":"hero-copy"} -->
+<div class="wp-block-group hero-copy">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">McKITRICK Real Estate</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"className":"hero-title"} -->
+<h1 class="wp-block-heading hero-title">Del activo a la decisión.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"hero-deck"} -->
+<p class="hero-deck">Monetización de bienes inmuebles y de activos en liquidación. Procesos ágiles y trazables.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#servicios">Servicios</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contacto/">Contacto</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+<!-- wp:paragraph {"className":"floor-chip"} -->
+<p class="floor-chip">Planta Baja</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Aliado en la monetización.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>La prioridad publicada es un servicio transparente, ético y apegado al marco legal.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Misión: asistir en la administración y monetización de activos. Visión: acompañar la decisión en la operación.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Valores publicados: honestidad, transparencia y ética.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>El sitio muestra contadores de activos en cero: son marcadores de un carrusel, no cifras. [Cifras por definir]. El inventario en línea no está publicado.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/real-estate.jpg" alt="Volúmenes blancos de una casa contemporánea"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly","anchor":"servicios"} -->
+<div id="servicios" class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Servicios</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service-grid"} -->
+<div class="wp-block-group service-grid">
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">01</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Administración de activos</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Apoyo en administración, inventariado, clasificación, avalúos y regularización, para preparar la monetización.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">02</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Monetización de activos</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Convertir activos en ingreso, con un proceso documentado de principio a fin.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"service"} -->
+<div class="wp-block-group service">
+<!-- wp:paragraph {"className":"num"} -->
+<p class="num">03</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Venta de inmuebles</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Acompañamiento en la decisión de una operación inmobiliaria.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/planos.jpg" alt="Planos arquitectónicos sobre una mesa"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:paragraph -->
+<p>El detalle importa: inventario, clasificación y avalúo antes de salir al mercado.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph -->
+<p><a href="https://www.instagram.com/mkre_alestate/">Instagram @mkre_alestate</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="mailto:contacto@mckitrick.com.mx">contacto@mckitrick.com.mx</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<figure class="map-frame"><iframe title="Mapa: Prol. Paseo de la Reforma 1236, Santa Fe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-99.2825%2C19.3518%2C-99.2676%2C19.3632&amp;layer=mapnik&amp;marker=19.3574843%2C-99.2750919"></iframe></figure>
+<!-- /wp:html -->
+<!-- wp:paragraph -->
+<p>Prol. Paseo de la Reforma 1236, Col. Santa Fe, Cuajimalpa de Morelos, C.P. 05348, Ciudad de México.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="tel:+525572527600">+52 55 7252 7600</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"floor-legend"} -->
+<div class="wp-block-group floor-legend">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Planta Baja · esta área</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Abogados y Real Estate.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Piso 6</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Aviation, Insurance y Finance.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph -->
+<p>La distribución por piso proviene de la indicación del cliente. La dirección publicada en los sitios actuales figura en planta baja.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>16</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>real-estate</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Foro McKITRICK</title>
+<link>https://mckitrick.local/foro/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=17</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"hero page-hero","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull hero page-hero">
+<!-- wp:html -->
+<div class="hero-media"><img src="/wp-content/themes/mckitrick/assets/images/foro.jpg" alt=""/></div>
+<!-- /wp:html -->
+<!-- wp:group {"layout":{"type":"default"},"className":"hero-copy"} -->
+<div class="wp-block-group hero-copy">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Foro McKITRICK</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"className":"hero-title"} -->
+<h1 class="wp-block-heading hero-title">Gente que sí construye.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"hero-deck"} -->
+<p class="hero-deck">Conversaciones con impacto. Invitados poco visibles que trabajan, construyen y mejoran el país.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contacto/">Escribir al grupo</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Una sección propia, no una práctica más.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>El cliente lo describe así: el podcast no está enfocado en abogados ni en una sola área. McKITRICK está detrás del proyecto y quiere que se reconozca en el encabezado.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>[Episodios por definir]. No hay listado público en los sitios actuales.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"media-frame"} -->
+<figure class="wp-block-image size-full media-frame"><img src="/wp-content/themes/mckitrick/assets/images/foro.jpg" alt="Pasillo iluminado de un espacio de trabajo"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"band reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull band reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Cuando haya un episodio, vive aquí.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>La ficha queda lista: título, invitado, tema y enlace.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contacto/">Proponer un tema</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>17</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>foro</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Insights</title>
+<link>https://mckitrick.local/insights/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=18</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Insights</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Notas.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Las entradas están marcadas como ejemplo. Sirven para ver la sección; no son noticias emitidas por McKITRICK.</p>
+<!-- /wp:paragraph -->
+<!-- wp:query {"queryId":7,"query":{"perPage":6,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false}} -->
+<div class="wp-block-query">
+<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:post-terms {"term":"category"} /-->
+<!-- wp:post-title {"isLink":true,"level":3} /-->
+<!-- wp:post-excerpt {"excerptLength":24} /-->
+<!-- /wp:post-template -->
+</div>
+<!-- /wp:query -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>18</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>insights</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Equipo</title>
+<link>https://mckitrick.local/equipo/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=19</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Directorio</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Personas con nombre público.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Fotografías institucionales: [por definir]. No usamos retratos de archivo como si fueran el equipo.</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person-grid"} -->
+<div class="wp-block-group person-grid">
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Abogados · Socio</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Roberto J. Andrade Martínez</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Corporativo, telecomunicaciones, infraestructura, fusiones y adquisiciones, auditoría legal y litigio civil, administrativo y mercantil.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"person-meta"} -->
+<p class="person-meta"><a href="mailto:roberto@mckitrick.com.mx">roberto@mckitrick.com.mx</a> · (55) 7252 7600</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Abogados · Socio</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Sebastián de la Mora Aguirre</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Corporativo, telecomunicaciones, inmobiliario e infraestructura, fusiones y adquisiciones, auditoría legal y litigio.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"person-meta"} -->
+<p class="person-meta">(55) 7252 7600</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Abogados · Abogada</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Alhondra Berumen</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Egresada de la UNAM, con mención honorífica. Litigio civil, mercantil y administrativo.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"person-meta"} -->
+<p class="person-meta"><a href="mailto:alhondra@mckitrick.com.mx">alhondra@mckitrick.com.mx</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Abogados · Abogada</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Aura Clavijo</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Egresada de la Universidad Colegio Mayor de Nuestra Señora del Rosario, Colombia. Derecho corporativo.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Abogados · Abogado</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Gustavo De Alba Campomanes</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Egresado de la UNAM. Responsable de la Red Nacional de Abogados y del estudio de asuntos administrativos.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Abogados · Abogado</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Germán Fajardo Gallegos</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Egresado de la Universidad Panamericana. Litigio en concursos mercantiles.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Abogados · Abogado</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">José Fernando Carrasco Campos</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Egresado de la UNAM. Sección B de concursos mercantiles.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Abogados · Abogado</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Pablo Ventosa</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Egresado de la Universidad Panamericana, especialidad en instituciones de derecho mercantil. Sección A de concursos mercantiles.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Abogados · Abogado</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Pedro López</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Egresado de la UVM, con maestría en administración de justicia y juicios orales. Litigio penal desde 2011, en el área corporativa.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Finance · Socio</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Edson Ferreira</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Fue CFO de Telefónica México por más de 10 años, en una empresa con ingresos superiores a 2,500 millones de dólares, según la biografía publicada. VP de Planeación y Controller en México y Centroamérica. La misma fuente refiere emisiones en México, Brasil y Estados Unidos, venta de activos de telecomunicaciones por más de mil millones de dólares y reestructuraciones de deuda.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"person-meta"} -->
+<p class="person-meta"><a href="mailto:edson@mckitrick.com.mx">edson@mckitrick.com.mx</a> · (55) 7252 7600</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Finance · Socio</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Miguel Ángel Ollora</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Directivo en Telefónica Móviles, con gestión financiera en México y Argentina. Formación en Ciencias Económicas y Empresariales y especialización en Desarrollo Gerencial. Docencia y publicaciones sobre el mercado laboral y empresarial.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"person-meta"} -->
+<p class="person-meta"><a href="mailto:miguel@mckitrick.com.mx">miguel@mckitrick.com.mx</a> · (55) 7252 7600</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Aviation · Socio</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Alfonso Aranalde</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Socio. El sitio de Aviation repite, palabra por palabra, la ficha de especialidades de otro perfil. Aquí solo queda el cargo y el contacto publicado.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"person-meta"} -->
+<p class="person-meta"><a href="mailto:alfonso@mckitrickaviation.com">alfonso@mckitrickaviation.com</a> · (55) 7252 7600</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Aviation · Especialista</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Arturo Duhart Irabien</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Experiencia como piloto y en gestión operativa y de seguridad aérea. Ha trabajado en Mexicana, Aeroméxico y Aeroperú, según la biografía publicada.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person"} -->
+<div class="wp-block-group person">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía institucional por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Aviation · Abogado</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Fernando Franco de la Garza</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Egresado de la Universidad La Salle, con maestría en la Universidad Panamericana. Derecho corporativo, financiero y concursal.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"person-meta"} -->
+<p class="person-meta"><a href="mailto:fernandof@mckitrick.com.mx">fernandof@mckitrick.com.mx</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person is-placeholder"} -->
+<div class="wp-block-group person is-placeholder">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Insurance · [Cargo por definir]</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">[Nombre por definir]</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>No hay directorio público en el sitio de Insurance.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"person is-placeholder"} -->
+<div class="wp-block-group person is-placeholder">
+<!-- wp:html -->
+<div class="person-photo"><span>Fotografía por definir</span></div>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Real Estate · [Cargo por definir]</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">[Nombre por definir]</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>No hay directorio público en el sitio de Real Estate.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>19</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>equipo</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Contacto</title>
+<link>https://mckitrick.local/contacto/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=20</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Contacto</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Escríbanos.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Nos interesa atenderle. Este formulario no envía datos: es la maqueta del canal.</p>
+<!-- /wp:paragraph -->
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:html -->
+<form class="demo-form" action="#" method="post" novalidate><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="on"><label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" autocomplete="on"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" autocomplete="on"><label for="asunto">Asunto</label><input id="asunto" name="asunto" type="text" autocomplete="on"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje"></textarea><button type="submit">Enviar</button><p class="form-status" role="status" hidden>Este formulario es una demostración visual. El envío no está activo.</p></form>
+<!-- /wp:html -->
+<!-- wp:paragraph -->
+<p>Grupo, Finance, Abogados y Real Estate: contacto@mckitrick.com.mx</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Insurance: atencionaclientes@mckinsurance.mx</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Aviation: alfonso@mckitrickaviation.com</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:html -->
+<figure class="map-frame"><iframe title="Mapa: Prol. Paseo de la Reforma 1236, Santa Fe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-99.2825%2C19.3518%2C-99.2676%2C19.3632&amp;layer=mapnik&amp;marker=19.3574843%2C-99.2750919"></iframe></figure>
+<!-- /wp:html -->
+<!-- wp:paragraph -->
+<p>Prol. Paseo de la Reforma 1236, Col. Santa Fe, Cuajimalpa de Morelos, C.P. 05348, Ciudad de México.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="tel:+525572527600">+52 55 7252 7600</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"layout":{"type":"default"},"className":"floor-legend"} -->
+<div class="wp-block-group floor-legend">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Planta Baja · esta área</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Abogados y Real Estate.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Piso 6</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Aviation, Insurance y Finance.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph -->
+<p>La distribución por piso proviene de la indicación del cliente. La dirección publicada en los sitios actuales figura en planta baja.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Houston</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>7901 Research Forest Drive, Ste 400 #3007, The Woodlands, TX 77382.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>+1 (713) 489 1772, publicado como toll free.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>20</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>contacto</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Créditos</title>
+<link>https://mckitrick.local/creditos/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=21</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Créditos</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Imágenes que no son del cliente.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Los sitios actuales no tienen un archivo fotográfico institucional utilizable a esta escala. Las imágenes de esta maqueta son de licencia libre y están marcadas. El detalle vive en CREDITS.md del repositorio.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Video de portada: Mixkit, “Apartments building”, id 3115. Licencia Mixkit Stock Video Free. Provisional.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Unsplash, licencia Unsplash: photo-1487958449943-2429e8be8625 (grupo), photo-1486406146926-c627a92ad1ab (finance), photo-1521587760476-6c12a4b040da (abogados), photo-1497366216548-37526070297c (foro).</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Pexels, licencia Pexels: 323780 (real estate), 323705 (insurance), 358319 (aviation), 271667 (planos).</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>21</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>creditos</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Home</title>
+<link>https://mckitrick.local/en/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=22</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"hero","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull hero">
+<!-- wp:html -->
+<div class="hero-media" style="background:#082e26 url(/wp-content/themes/mckitrick/assets/images/hero-poster.jpg) center/cover no-repeat"><video class="hero-video" autoplay muted loop playsinline poster="/wp-content/themes/mckitrick/assets/images/hero-poster.jpg" src="/wp-content/themes/mckitrick/assets/video/hero.mp4"></video></div>
+<!-- /wp:html -->
+<!-- wp:group {"layout":{"type":"default"},"className":"hero-copy"} -->
+<div class="wp-block-group hero-copy">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">McKITRICK</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1,"className":"hero-title"} -->
+<h1 class="wp-block-heading hero-title">Clarity, before the decision.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"hero-deck"} -->
+<p class="hero-deck">Legal, finance, risk, real estate and aviation advice. One standard.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/el-grupo/">The group</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/en/contact/">Contact</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+<!-- wp:paragraph {"className":"provisional"} -->
+<p class="provisional">English sample. The rest of the site stays in Spanish until a full translation is validated. Provisional stock video, Mixkit license.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Five practices. One group.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Abogados handles corporate, insolvency, administrative and litigation work. Aviation covers aeronautical law from Mexico City and Houston. Finance publishes restructuring and insolvency figures dated 31 December 2024. Insurance identifies risk and places it with insurers. Real Estate administers and monetizes assets.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/">Spanish home</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>22</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>en</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Contact</title>
+<link>https://mckitrick.local/contact/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=23</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:group {"layout":{"type":"default"},"className":"section reveal","align":"full","templateLock":"contentOnly"} -->
+<div class="wp-block-group alignfull section reveal">
+<!-- wp:group {"layout":{"type":"default"},"className":"wrap"} -->
+<div class="wp-block-group wrap">
+<!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Contact</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Write to us.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Sample English page. The form does not send.</p>
+<!-- /wp:paragraph -->
+<!-- wp:columns {"className":"split"} -->
+<div class="wp-block-columns split">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:html -->
+<form class="demo-form" action="#" method="post" novalidate><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="on"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="on"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="on"><label for="subject">Subject</label><input id="subject" name="subject" type="text" autocomplete="on"><label for="mensaje">Message</label><textarea id="mensaje" name="mensaje"></textarea><button type="submit">Send</button><p class="form-status" role="status" hidden>This form is a visual demo. Nothing is sent.</p></form>
+<!-- /wp:html -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:paragraph -->
+<p>Prol. Paseo de la Reforma 1236, Santa Fe, Cuajimalpa de Morelos, 05348, Mexico City.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>+52 55 7252 7600</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>contacto@mckitrick.com.mx</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<figure class="map-frame"><iframe title="Mapa: Prol. Paseo de la Reforma 1236, Santa Fe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-99.2825%2C19.3518%2C-99.2676%2C19.3632&amp;layer=mapnik&amp;marker=19.3574843%2C-99.2750919"></iframe></figure>
+<!-- /wp:html -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>23</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>contact</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>22</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>page</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title>Ejemplo: orden en un concurso mercantil</title>
+<link>https://mckitrick.local/ejemplo-orden-en-un-concurso/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=24</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph {"className":"example-flag"} -->
+<p class="example-flag">Ejemplo editorial. Este texto demuestra la sección de notas. No es una comunicación publicada por McKITRICK.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">El perímetro, primero.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Abogados publica un equipo con registro ante el IFECOM y una práctica de administración y control: legal, contable, fiscal, financiera y de sistemas. Finance publica, en la misma familia de asuntos, reestructuración y concursos.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Un concurso pide cronología, documentos y una sola versión de los números. Esta nota no describe un caso ni un resultado.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>[Desarrollo por definir con el área].</p>
+<!-- /wp:paragraph -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[Qué hace un equipo que entra a la administración y al control cuando la empresa está en concurso.]]></excerpt:encoded>
+<wp:post_id>24</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>ejemplo-orden-en-un-concurso</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="ejemplo"><![CDATA[Ejemplo]]></category>
+</item>
+<item>
+<title>Ejemplo: antes de transferir un riesgo</title>
+<link>https://mckitrick.local/ejemplo-programa-de-riesgos/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=25</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph {"className":"example-flag"} -->
+<p class="example-flag">Ejemplo editorial. Este texto demuestra la sección de notas. No es una comunicación publicada por McKITRICK.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">No empieza en la póliza.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>El sitio de Insurance ordena el trabajo en identificación, análisis, financiamiento y soluciones. El financiamiento puede quedarse en la empresa, pasar a un tercero o combinarse.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>También recuerda que el seguro es un control de continuidad y un punto que Sarbanes Oxley trata como señal de transparencia.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Sin nombres de clientes y sin primas. [Ejemplo por desarrollar].</p>
+<!-- /wp:paragraph -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[Los cuatro pasos que Insurance ya publica: identificar, valorar, financiar y proponer control.]]></excerpt:encoded>
+<wp:post_id>25</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>ejemplo-programa-de-riesgos</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="ejemplo"><![CDATA[Ejemplo]]></category>
+</item>
+<item>
+<title>Ejemplo: frentes de una operación aérea</title>
+<link>https://mckitrick.local/ejemplo-frentes-de-una-operacion-aerea/</link>
+<pubDate>Mon, 01 Dec 2025 12:00:00 +0000</pubDate>
+<dc:creator><![CDATA[admin]]></dc:creator>
+<guid isPermaLink="false">https://mckitrick.local/?page_id=26</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph {"className":"example-flag"} -->
+<p class="example-flag">Ejemplo editorial. Este texto demuestra la sección de notas. No es una comunicación publicada por McKITRICK.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Cinco frentes, una operación.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Aviation publica asesoría ante OACI, IATA, DGAC, FAA y EASA; contratos de arrendamiento y compraventa; litigio; seguros; y un First Response 24/7 para incidentes en aeropuertos del continente.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Este texto solo enumera esos frentes. No relata un accidente ni un dictamen.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>[Caso por definir].</p>
+<!-- /wp:paragraph -->
+]]></content:encoded>
+<excerpt:encoded><![CDATA[Regulatorio, contratos, seguros y respuesta en aeropuerto. Un mapa, no un expediente.]]></excerpt:encoded>
+<wp:post_id>26</wp:post_id>
+<wp:post_date>2025-12-01 12:00:00</wp:post_date>
+<wp:post_date_gmt>2025-12-01 12:00:00</wp:post_date_gmt>
+<wp:post_modified>2025-12-01 12:00:00</wp:post_modified>
+<wp:post_modified_gmt>2025-12-01 12:00:00</wp:post_modified_gmt>
+<wp:comment_status>closed</wp:comment_status>
+<wp:ping_status>closed</wp:ping_status>
+<wp:post_name>ejemplo-frentes-de-una-operacion-aerea</wp:post_name>
+<wp:status>publish</wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type>post</wp:post_type>
+<wp:post_password></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="ejemplo"><![CDATA[Ejemplo]]></category>
+</item>
+
+</channel>
+</rss>
